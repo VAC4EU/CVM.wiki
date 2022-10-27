@@ -7,7 +7,8 @@
 a) Missing packages should be installed automatically by the script but sometimes updating an existing one may cause an error.
 b) If the script does not find the output of the pregnancy in the specified folder it produces an error.
 6) If everything is ok, run the script
-## In case of problems, please open an issue on GitHub, in case you prefer the issue to be private please use [this repository](https://github.com/VAC4EU/CVM_development/issues)
+
+*In case of problems, please open an issue on GitHub, in case you prefer the issue to be private please use [this repository](https://github.com/VAC4EU/CVM_development/issues)*
 
 ### Features to be aware of:
 1) A computational graph is provided in [this page](https://vac4eu.github.io/CVM/) which shows the interdependence between steps and outputs. This is useful if you need to understand what each step produces rerun only a part of the script.
