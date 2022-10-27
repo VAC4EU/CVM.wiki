@@ -10,8 +10,8 @@ b) If the script does not find the output of the pregnancy in the specified fold
 ### In case of problems,please open an issue on GitHub
 
 ### Features to be aware of:
-1) A computational graph is provided in [this page](https://vac4eu.github.io/CVM/) which shows the interdependence between steps and outputs. This is useful if you need to rerun only a part of the script.
-2) Datamodels for each dataset are stored in the codebook on the ROC20 Sharepoint ([here](https://teamitresearch.sharepoint.com/sites/EMAtenderROC20/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FEMAtenderROC20%2FShared%20Documents%2F08%2E%20EHR%20studies%2F00%2ESAP%5Fgeneric%2Fcodebooks))
+1) A computational graph is provided in [this page](https://vac4eu.github.io/CVM/) which shows the interdependence between steps and outputs. This is useful if you need to understand what each step produces rerun only a part of the script.
+2) Datamodels for each intermediate dataset (D3, D4, D5) are stored in the codebook on the ROC20 Sharepoint ([here](https://teamitresearch.sharepoint.com/sites/EMAtenderROC20/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FEMAtenderROC20%2FShared%20Documents%2F08%2E%20EHR%20studies%2F00%2ESAP%5Fgeneric%2Fcodebooks))
 3) Every step is independent of each other. This means that if a bug occur in a step, the previous ones can be skipped when the need to rerun comes.
 4) Most final tables are exported in csv, RData, html and rtf
 5) After each step the environment clean itself automatically. This consequence is, if there is a RAM shortage issue then it is useless to try and rerun only a single step at a time. Instead, quickly open an issue and we will try to find a solution.
