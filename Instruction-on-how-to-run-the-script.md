@@ -1,14 +1,14 @@
 ### To run the script this is the checklist of what to do:
 1) Download the binary file (.zip) included in this release, extract the folder, and copy it to your server.
-a) In case you have already run a previous version and your instance has not changed, copy the new script in the same folder as the older one by replacing existing files.
+   - In case you have already run a previous version and your instance has not changed, copy the new script in the same folder as the older one by replacing existing files.
 2) Open the file 01_parameters_program.R inside the folder p_parameters
 3) Modify the parameters dirinput and dirpregnancy with the folder where are stored the CDM tables and the output of the pregnancy script respectively.
 4) Open the to_run file and run just the parameters.
 5) Check if everything is working correctly. Especially:
-a) Missing packages should be installed automatically by the script but sometimes updating an existing one may cause an error.
-b) If the script does not find the output of the pregnancy in the specified folder it produces an error.
+   - Missing packages should be installed automatically by the script but sometimes updating an existing one may cause an error.
+   - If the script does not find the output of the pregnancy in the specified folder it produces an error.
 6) If everything is ok, run the script
-a) In case you have already run a previous version and your instance has not changed, you should rerun only steps affected by the errors fixed in the release (and other steps which depend on them) or steps that I will directly specify to you.
+   - In case you have already run a previous version and your instance has not changed, you should rerun only steps affected by the errors fixed in the release (and other steps which depend on them) or steps that I will directly specify to you.
 
 *In case of problems, **please open an issue [in this same repository](https://github.com/VAC4EU/CVM/issues)**. In case you prefer the issue to be **private**, please use [this repository](https://github.com/VAC4EU/CVM_development/issues)*
 
