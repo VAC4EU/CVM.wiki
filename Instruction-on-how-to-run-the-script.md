@@ -8,7 +8,7 @@
    - Missing packages should be installed automatically by the script but sometimes updating an existing one may cause an error.
    - If the script does not find the output of the pregnancy in the specified folder it produces an error.
 6) If everything is ok, run the script
-   - In case you have already run a previous version and your instance has not changed, you should rerun only steps affected by the errors fixed in the release (and other steps which depend on them) or steps that I will directly specify to you.
+   - In case you have already run a previous version and your instance has not changed, you should rerun only steps affected by the errors fixed in the release (and other steps which depend on them) or steps specified in the release statement.
 
 *In case of problems, **please open an issue [in this same repository](https://github.com/VAC4EU/CVM/issues)**. In case you prefer the issue to be **private**, please use [this repository](https://github.com/VAC4EU/CVM_development/issues)*
 
