@@ -6,7 +6,7 @@ In this wiki we illustrate the scripts stored in this repository
 
 The most recent release is the [Readiness Release 2.0.1](https://github.com/VAC4EU/CVM/releases/tag/v2.0.1)
 
-Documentation on this script are available [here](https://github.com/VAC4EU/CVM/wiki/Instruction-on-how-to-run-the-readiness-script/)
+Documentation on this script is available [here](https://github.com/VAC4EU/CVM/wiki/Instruction-on-how-to-run-the-readiness-script/)
 
 **Myocarditis manuscript**
 
