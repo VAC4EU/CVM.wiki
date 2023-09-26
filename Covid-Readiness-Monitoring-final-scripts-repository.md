@@ -1,6 +1,6 @@
 Welcome to the CVM wiki!
 
-In this wiki we illustrate the scripts stored in this repository
+This repository stores the releases of the CVM project that were used to produce deliverables and/or manuscripts. Each release comes with instructions to run the script, and with synthetic data. Note that the data are fictitious and are included for illustration purposes only.
 
 **Readiness**
 
