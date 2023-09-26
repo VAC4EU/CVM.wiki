@@ -8,7 +8,7 @@ This is the script used to generate [this report](https://zenodo.org/record/8280
 
 The full documentation of the release is available [here](https://vac4eu.github.io/CVM/) 
 
-The release itself is [here](https://github.com/VAC4EU/CVM/releases/tag/v3.3.1) and is also stored in Zenodo [here](https://zenodo.org/record/8272058), please refer to this link to a detailed list of authors.
+The release itself is [here](https://github.com/VAC4EU/CVM/releases/tag/v3.3.1) and is also stored in Zenodo [here](https://zenodo.org/record/8272058), please refer to this link for a detailed list of authors.
 
 **Myocarditis manuscript**
 
