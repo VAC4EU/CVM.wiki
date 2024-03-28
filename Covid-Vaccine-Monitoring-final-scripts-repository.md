@@ -17,3 +17,8 @@ The release that fed the myocarditis manuscript is [here](https://github.com/VAC
 **Severity in children**
 
 The release that fed the report on severity in children is [here](https://github.com/VAC4EU/CVM/tree/Release_covid_children)
+
+**SCCS**
+
+The script that fed the SCCS manuscript is [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10890868.svg)](https://doi.org/10.5281/zenodo.10890868)
+
